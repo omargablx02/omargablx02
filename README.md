@@ -9,6 +9,8 @@
 
 <p>
 <img src="https://raw.githubusercontent.com/omargablx02/ICONS/main/all_icons/windows/windows.svg" alt="Windows" height="40px" />&nbsp;&nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/omargablx02/ICONS/main/all_icons/microsoft365/microsoft-365.svg" alt="Microsoft 365" height="40px" />&nbsp;&nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/omargablx02/ICONS/main/all_icons/powershell/powershell.svg" alt="PowerShell" height="40px" />&nbsp;&nbsp;&nbsp;
 <img src="https://raw.githubusercontent.com/omargablx02/ICONS/main/all_icons/linux/linux-tux-svgrepo-com.svg" alt="Linux" height="40px" />&nbsp;&nbsp;&nbsp;
 <img src="https://raw.githubusercontent.com/omargablx02/ICONS/main/all_icons/python/python-svgrepo-com.svg" alt="Python" height="40px" />&nbsp;&nbsp;&nbsp;
 <img src="https://raw.githubusercontent.com/omargablx02/ICONS/main/all_icons/bash/bash-icon-svgrepo-com.svg" alt="Bash" height="40px" />&nbsp;&nbsp;&nbsp;
