@@ -58,10 +58,9 @@ I build hands-on labs to strengthen my skills in Microsoft 365, Active Directory
 | Certification | Provider | Date | Certificate |
 | :--- | :--- | :--- | :--- |
 | Python Programming Basics | Mahara-Tech (ITI) | November 2026 | [View](https://drive.google.com/file/d/1j7VvtziT4Ja7xoZO5X75xsjYmn71bCfZ/view) |
-| Red Hat System Administration I (RH124) | Mahara-Tech (ITI) | July 2025 | [View](https://drive.google.com/file/d/18exjifE3nMi0K6h83J_25HdgM0A2WHZP/view) |
-| Ubuntu Linux Essentials | Mahara-Tech (ITI) | May 2025 | [View](https://drive.google.com/file/d/1HKopQFYw3A-V48O-DnfbtqLU95WN3Do5/view) |
-| Git and GitHub | 365 Data Science | April 2026 | [View](https://learn.365datascience.com/c/4fcfd665f4) |
-| Python Programming and Scripting | Udemy | October 2022 | [View](https://drive.google.com/file/d/1lpN2G1g3dKuFDUNywQjMzB0I9UmN-7Kf/view) |
+| Red Hat System Administration I | Mahara-Tech (ITI) | July 2026 | [View](https://drive.google.com/file/d/18exjifE3nMi0K6h83J_25HdgM0A2WHZP/view) |
+| Ubuntu Linux Essentials | Mahara-Tech (ITI) | May 2026 | [View](https://drive.google.com/file/d/1HKopQFYw3A-V48O-DnfbtqLU95WN3Do5/view) |
+| Python: From Zero to Hero | Udemy | October 2022 | [View](https://drive.google.com/file/d/1lpN2G1g3dKuFDUNywQjMzB0I9UmN-7Kf/view) |
 
 ## Coursework
 
