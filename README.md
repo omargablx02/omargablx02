@@ -37,7 +37,7 @@ I build hands-on labs to strengthen my skills in Microsoft 365, Active Directory
 | **End-User Support** | Windows 10/11 troubleshooting, software installation, hardware/peripheral setup, printer and driver issues, remote support (AnyDesk, TeamViewer, RDP) |
 | **Windows / Identity** | Windows Server 2012/2016 administration; Active Directory lab work (AD DS, Group Policy/GPO, DNS, OUs, LDAP, Kerberos), user accounts, permissions, and file sharing |
 | **Microsoft 365 (Lab)** | Exchange Online, Teams, SharePoint basics, user/mailbox administration, license assignment, message trace, and L1/L2 troubleshooting runbooks (lab-tested) |
-| **Networking** | TCP/IP, DHCP, DNS, OSPF, HSRP, VLANs, ACLs, subnetting, Cisco/UniFi operations, and site-to-site VPN troubleshooting |
+| **Networking** | LAN/WAN troubleshooting, TCP/IP, DHCP, DNS, VLANs, subnetting, TP-Link switching, UniFi access points, and branch connectivity |
 | **Systems & Virtualization** | VMware, VirtualBox, Linux (RHEL, Rocky, CentOS, Ubuntu), backup routines, and documentation/SOPs |
 | **Automation** | PowerShell, Python (OOP), Bash, Git, GitHub |
 
